@@ -1,0 +1,25 @@
+{
+    "name": "John Ware MD",
+    "age": 74,
+    "address": {
+        "street": "Bradley Dam",
+        "city": "Lake Stevenfurt",
+        "state": "Georgia",
+        "zip": "88644"
+    },
+    "contact": {
+        "phone": "(542)279-4966",
+        "servicePhone": "800026463"
+    },
+    "birthday": "1951-20-10",
+    "ip": "171.132.193.227",
+    "foo": "bar",
+    "profile": {
+        "about": "Movie camera moment sing. Career former article.\nSeason moment reality security condition we investment Congress. Possible service somebody interview.",
+        "bio": "Require president never another argue. Charge single believe growth. Think could far whatever almost.\nTelevision magazine section human bar before fund why. Reality bring risk someone best."
+    },
+    "currency": [
+        "SHP",
+        "Saint Helena pound"
+    ]
+}
