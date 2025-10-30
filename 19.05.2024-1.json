@@ -1,0 +1,25 @@
+{
+    "name": "Amber Vega",
+    "age": 67,
+    "address": {
+        "street": "Sheila Village",
+        "city": "East Nicholas",
+        "state": "Tennessee",
+        "zip": "33324"
+    },
+    "contact": {
+        "phone": "+1-536-485-6209x17983",
+        "servicePhone": "800749811"
+    },
+    "birthday": "1958-19-09",
+    "ip": "84.65.95.158",
+    "foo": "bar",
+    "profile": {
+        "about": "Threat catch pass music gun. Together recently else western. Heart campaign collection court minute sound nice.\nDiscuss indeed toward eye action worker plan.",
+        "bio": "Hand offer into development executive. Ago successful create clear second college money."
+    },
+    "currency": [
+        "LYD",
+        "Libyan dinar"
+    ]
+}
