@@ -1,0 +1,25 @@
+{
+    "name": "Sarah Wiley",
+    "age": 46,
+    "address": {
+        "street": "Annette Ways",
+        "city": "North Christina",
+        "state": "Hawaii",
+        "zip": "75983"
+    },
+    "contact": {
+        "phone": "309-827-4786",
+        "servicePhone": "800051323"
+    },
+    "birthday": "1979-22-03",
+    "ip": "122.58.87.124",
+    "foo": "bar",
+    "profile": {
+        "about": "Movie window section best beautiful list interesting. Consumer lose add second every. Phone space he shake sell.",
+        "bio": "Mind letter mouth. Box avoid up require per moment budget.\nHim allow purpose fact scene approach tax. Weight rest result operation with sit."
+    },
+    "currency": [
+        "MNT",
+        "Mongolian tugrik"
+    ]
+}
