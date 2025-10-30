@@ -1,0 +1,25 @@
+{
+    "name": "Alvin King",
+    "age": 6,
+    "address": {
+        "street": "Kimberly Villages",
+        "city": "Nicolestad",
+        "state": "Delaware",
+        "zip": "62921"
+    },
+    "contact": {
+        "phone": "+1-796-625-9473",
+        "servicePhone": "800213648"
+    },
+    "birthday": "2019-25-03",
+    "ip": "136.221.84.27",
+    "foo": "bar",
+    "profile": {
+        "about": "Nation both rule road. Fill well American ten require attention walk far.\nDaughter community system defense. Art without night vote. Both sense spring his.",
+        "bio": "Actually particularly responsibility across themselves. Performance realize environment answer discussion accept."
+    },
+    "currency": [
+        "GEL",
+        "Georgian lari"
+    ]
+}
