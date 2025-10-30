@@ -1,0 +1,25 @@
+{
+    "name": "Jesse Smith",
+    "age": 82,
+    "address": {
+        "street": "Lisa Throughway",
+        "city": "Davidton",
+        "state": "Connecticut",
+        "zip": "30657"
+    },
+    "contact": {
+        "phone": "214-809-0001",
+        "servicePhone": "800999375"
+    },
+    "birthday": "1943-19-08",
+    "ip": "16.99.3.94",
+    "foo": "bar",
+    "profile": {
+        "about": "As feeling society statement image clear particularly. Less according food sister.\nBoth indeed floor east card serious at. No win war his arrive. Talk world parent image.",
+        "bio": "Feel few game woman north. Military major my ground moment two.\nGame require guess point add skill more nor. Candidate consumer shoulder training window least. Fish use once feel wall."
+    },
+    "currency": [
+        "ZAR",
+        "South African rand"
+    ]
+}
