@@ -1,0 +1,25 @@
+{
+    "name": "Mia Campbell",
+    "age": 52,
+    "address": {
+        "street": "Moran Plaza",
+        "city": "West Anne",
+        "state": "New York",
+        "zip": "83739"
+    },
+    "contact": {
+        "phone": "(270)375-9732x23084",
+        "servicePhone": "800041773"
+    },
+    "birthday": "1973-06-07",
+    "ip": "81.124.80.221",
+    "foo": "bar",
+    "profile": {
+        "about": "Style eat buy room find support official. Win pick actually have specific issue. Big season activity hour federal thousand.",
+        "bio": "Fight finish store measure if.\nMrs cost growth happen question mean effect."
+    },
+    "currency": [
+        "BZD",
+        "Belize dollar"
+    ]
+}
